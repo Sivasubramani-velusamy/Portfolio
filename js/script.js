@@ -31,6 +31,15 @@ const projects = [
         github: "https://github.com/Sivasubramani-velusamy/Ayurvedic-Drug-Recommendation",
         demo: "",
         paper: ""
+    },
+    {
+        title: "ShopAssist AI",
+        description: "A conversational shopping assistant adapted from the open-source ShoppingGPT project (MIT License, by Daisy). It combines a Gemini LLM with retrieval over a SQLite product database and FAISS-indexed store policies, a semantic router that separates chit-chat from product queries, and a LangChain shopping agent behind a Flask chat interface.",
+        technologies: ["Python", "Flask", "LangChain", "Google Gemini", "RAG", "FAISS", "SQLite", "Semantic Router"],
+        image: "",
+        github: "https://github.com/Sivasubramani-velusamy/ShopAssist-AI",
+        demo: "",
+        paper: ""
     }
 ];
 
